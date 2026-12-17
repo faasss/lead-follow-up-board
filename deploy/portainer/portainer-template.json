@@ -1,1 +1,18 @@
-{"version":"2","templates":[{"type":1,"title":"Lead Follow-Up Board","name":"lead-follow-up-board","description":"A small board for sent quotes: enter a client and the quote date, see the Day 2, Day 5 and Day 9 follow-up dates, and copy a ready message for each step.","categories":["Productivity"],"platform":"linux","image":"ghcr.io/faasss/lead-follow-up-board:0.1.0","ports":["8000:8000/tcp"],"restart_policy":"unless-stopped"}]}
+{
+  "version": "2",
+  "templates": [
+    {
+      "type": 1,
+      "title": "Lead Follow-Up Board",
+      "name": "lead-follow-up-board",
+      "description": "A small board for sent quotes: enter a client and the quote date, see the Day 2, Day 5 and Day 9 follow-up dates, and copy a ready message for each step.",
+      "logo": "https://faasss.github.io/faasss/tools/icons/icon-512.png",
+      "note": "Enter a client and quote date, get Day 2, Day 5 and Day 9 follow-up dates with copy-ready messages.",
+      "categories": ["Productivity"],
+      "platform": "linux",
+      "image": "ghcr.io/faasss/lead-follow-up-board:0.1.0",
+      "ports": ["8000:8000/tcp"],
+      "restart_policy": "unless-stopped"
+    }
+  ]
+}
